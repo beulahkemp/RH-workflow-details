@@ -1,18 +1,18 @@
 {
- "detail_ok": 3076,
+ "detail_ok": 2,
  "detail_gone": 0,
  "detail_err": 354,
- "wf_with_creations": 245,
- "creation_records": 440,
+ "wf_with_creations": 1,
+ "creation_records": 1,
  "creation_overflow_wf": 0,
  "shard": 1,
  "of": 4,
  "catalog_rows": 35524,
- "resumed_from": 32094,
- "walked_this_run": 3430,
- "elapsed_min": 11.9,
- "requests": 6506,
- "transport_errors": 7,
+ "resumed_from": 35168,
+ "walked_this_run": 356,
+ "elapsed_min": 0.5,
+ "requests": 358,
+ "transport_errors": 0,
  "note": "counts are DELTA for this run when resumed (full state is the jsonl)",
- "generated": "2026-12-03T12:35:52Z"
+ "generated": "2026-12-03T13:31:32Z"
 }
